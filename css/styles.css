@@ -267,7 +267,7 @@ body {
 .carousel-btn:hover,
 .carousel-btn:focus-visible {
   background: rgba(255,255,255,0.9);
-  transform: translateY(-50%) scale(1.05);
+  transform: translateY(-40%) scale(1.05);
   box-shadow: 0 14px 30px rgba(19,34,61,0.14);
 }
 
