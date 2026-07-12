@@ -5,16 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Everyday Calculator offers fast, light calculators for everyday math, starting with a full percentage calculator."
+      content="Everyday Calc offers fast, light calculators for everyday math, starting with a full percentage calculator."
     />
-    <title>Everyday Calculator</title>
+    <title>Everyday Calc</title>
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
     <header class="hero">
       <div class="container">
         <p class="eyebrow">Fast. Simple. Useful.</p>
-        <h1>Everyday Calculator</h1>
+        <h1>Everyday Calc</h1>
         <p class="hero-copy">
           A focused calculator experience for everyday arithmetic, beginning with a complete percentage calculator built for common search intent.
         </p>
@@ -22,6 +22,17 @@
     </header>
 
     <main class="container">
+      <section class="hero-deck" aria-label="Why use Everyday Calc">
+        <div class="hero-card">
+          <h2>Fast access to everyday math</h2>
+          <p>Five simple tools in one place so you can switch quickly between percentage, VAT, password, date, and mortgage calculations.</p>
+        </div>
+        <div class="hero-card">
+          <h2>Designed for quick decisions</h2>
+          <p>The mobile-first carousel keeps the interface light and easy to navigate on phones, tablets, and desktop screens.</p>
+        </div>
+      </section>
+
       <section class="tile-wrap" aria-label="Calculators">
         <button class="carousel-btn prev" aria-label="Previous" data-carousel-prev>‹</button>
         <div class="tile-carousel" id="main-carousel">
@@ -92,6 +103,13 @@
         </a>
         </div>
         <button class="carousel-btn next" aria-label="Next" data-carousel-next>›</button>
+        <div class="tile-indicators" aria-hidden="true">
+          <span class="tile-indicator active"></span>
+          <span class="tile-indicator"></span>
+          <span class="tile-indicator"></span>
+          <span class="tile-indicator"></span>
+          <span class="tile-indicator"></span>
+        </div>
       </section>
     </main>
 
