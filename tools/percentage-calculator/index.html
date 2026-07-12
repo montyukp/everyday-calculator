@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Use this percentage calculator to work out percentages, percentage changes, reverse percentages, and percentage differences quickly."
+    />
+    <title>Percentage Calculator | Everyday Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="../../js/percentage-calculator.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="back-link" href="../../index.html">← Back to home</a>
+        <p class="eyebrow">Flagship tool</p>
+        <h1>Percentage Calculator</h1>
+        <p class="intro">
+          Solve the most common percentage questions in one place: find a percentage of a number, work out percentage change, reverse a percentage increase, and more.
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card tool-card" aria-labelledby="calculator-title">
+        <div class="card-header">
+          <h2 id="calculator-title">Choose a percentage mode</h2>
+          <p>Each mode uses its own inputs and updates the answer instantly as you type.</p>
+        </div>
+
+        <div class="mode-switcher" role="tablist" aria-label="Percentage calculator modes">
+          <button class="mode-tab active" data-mode="percent-of" role="tab" aria-selected="true">X% of Y</button>
+          <button class="mode-tab" data-mode="is-percent-of" role="tab" aria-selected="false">X is what % of Y</button>
+          <button class="mode-tab" data-mode="find-number" role="tab" aria-selected="false">X is Y% of what?</button>
+          <button class="mode-tab" data-mode="increase" role="tab" aria-selected="false">Increase</button>
+          <button class="mode-tab" data-mode="decrease" role="tab" aria-selected="false">Decrease</button>
+          <button class="mode-tab" data-mode="percent-change" role="tab" aria-selected="false">% change</button>
+          <button class="mode-tab" data-mode="reverse" role="tab" aria-selected="false">Reverse</button>
+          <button class="mode-tab" data-mode="difference" role="tab" aria-selected="false">Difference</button>
+          <button class="mode-tab" data-mode="points" role="tab" aria-selected="false">Points vs change</button>
+        </div>
+
+        <div class="calculator-panel" role="tabpanel">
+          <form class="calculator-form" id="percentage-form">
+            <div class="field-grid" id="field-grid"></div>
+            <div class="direction-group" id="direction-group" hidden>
+              <label for="direction">Direction</label>
+              <select id="direction" name="direction">
+                <option value="increase">Increase</option>
+                <option value="decrease">Decrease</option>
+              </select>
+            </div>
+          </form>
+
+          <div class="result-panel" aria-live="polite">
+            <p class="result-label">Result</p>
+            <p class="result-value" id="result-value">—</p>
+            <p class="result-summary" id="result-summary">Start typing to calculate.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card faq-card" aria-labelledby="faq-title">
+        <div class="card-header">
+          <h2 id="faq-title">Common percentage questions</h2>
+          <p>These short answers support both users and search engines.</p>
+        </div>
+        <div class="faq-list">
+          <article>
+            <h3>How do I calculate a percentage of a number?</h3>
+            <p>Multiply the number by the percentage and divide by 100. For example, 15% of 200 is 30.</p>
+          </article>
+          <article>
+            <h3>How do I find what percentage one number is of another?</h3>
+            <p>Divide the first number by the second and multiply by 100. For example, 40 is 20% of 200.</p>
+          </article>
+          <article>
+            <h3>What is the difference between percentage change and percentage points?</h3>
+            <p>Percentage points show the raw difference between percentages, while percentage change compares the relative change from the old value.</p>
+          </article>
+          <article>
+            <h3>How do I reverse a percentage increase to find the original number?</h3>
+            <p>Divide the final value by $1 + \frac{percent}{100}$ for an increase, or by $1 - \frac{percent}{100}$ for a decrease.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

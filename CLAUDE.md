@@ -18,3 +18,4 @@ A lightweight, single-purpose calculator landing page for quick everyday arithme
 ## Working notes
 - The current scaffold includes a landing page shell, basic styling, and placeholder calculator UI.
 - The next step will be to replace the placeholder interactions with the full calculator behavior from the build spec.
+- After completing each meaningful step or milestone, run `git add .` and `git commit` with a clear, descriptive commit message — don't wait for me to ask.
