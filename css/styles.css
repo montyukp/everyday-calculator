@@ -234,6 +234,11 @@ body {
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   padding: 0.3rem 0.8rem;
+  scrollbar-width: none;
+}
+
+.tile-carousel::-webkit-scrollbar {
+  display: none;
 }
 
 .tile-carousel .tile-card {
@@ -246,7 +251,7 @@ body {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  background: rgba(255,255,255,0.9);
+  background: rgba(255,255,255,0.95);
   border: 1px solid var(--border);
   width: 40px;
   height: 40px;
@@ -255,6 +260,7 @@ body {
   place-items: center;
   cursor: pointer;
   box-shadow: 0 6px 16px rgba(19,34,61,0.08);
+  z-index: 1;
 }
 
 .carousel-btn.prev { left: 8px; }
