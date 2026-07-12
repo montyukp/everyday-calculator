@@ -22,7 +22,9 @@
     </header>
 
     <main class="container">
-      <section class="tile-grid" aria-label="Calculators">
+      <section class="tile-wrap" aria-label="Calculators">
+        <button class="carousel-btn prev" aria-label="Previous" data-carousel-prev>‹</button>
+        <div class="tile-carousel" id="main-carousel">
         <a class="tile-card" href="tools/percentage-calculator/index.html">
           <div class="tile-icon">%</div>
           <div class="tile-body">
@@ -62,6 +64,8 @@
             <p>Estimate monthly repayments and total interest.</p>
           </div>
         </a>
+        </div>
+        <button class="carousel-btn next" aria-label="Next" data-carousel-next>›</button>
       </section>
     </main>
 
@@ -70,5 +74,6 @@
         <p>Built for fast everyday use.</p>
       </div>
     </footer>
+    <script src="js/carousel.js"></script>
   </body>
 </html>
