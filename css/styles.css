@@ -271,8 +271,13 @@ body {
   box-shadow: 0 14px 30px rgba(19,34,61,0.14);
 }
 
-.carousel-btn.prev { left: 8px; }
-.carousel-btn.next { right: 8px; }
+.carousel-btn.prev { left: -14px; }
+.carousel-btn.next { right: -14px; }
+
+@media (max-width: 520px) {
+  .carousel-btn.prev { left: 4px; }
+  .carousel-btn.next { right: 4px; }
+}
 
 @media (min-width: 900px) {
   .tile-carousel { padding: 0.6rem 1rem; }
