@@ -1,0 +1,119 @@
+:root {
+  color-scheme: light;
+  --bg: #f5f7fb;
+  --surface: #ffffff;
+  --text: #14213d;
+  --muted: #5f6b7a;
+  --accent: #2563eb;
+  --accent-strong: #1d4ed8;
+  --border: #dce3ee;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.container {
+  width: min(92%, 960px);
+  margin: 0 auto;
+}
+
+.hero {
+  padding: 4rem 0 2rem;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: var(--accent);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.hero-copy {
+  margin: 0.75rem auto 0;
+  max-width: 700px;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(20, 33, 61, 0.06);
+}
+
+.card-header h2 {
+  margin: 0 0 0.25rem;
+}
+
+.card-header p {
+  margin: 0 0 1rem;
+  color: var(--muted);
+}
+
+.calculator-shell {
+  display: grid;
+  gap: 1rem;
+}
+
+.display {
+  padding: 1rem 1.25rem;
+  border-radius: 16px;
+  background: #111827;
+  color: white;
+  font-size: 2rem;
+  text-align: right;
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+button {
+  border: 0;
+  border-radius: 14px;
+  padding: 1rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  background: #eef2ff;
+  color: var(--text);
+  cursor: pointer;
+}
+
+button:hover {
+  background: #dbeafe;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.footer {
+  padding: 2rem 0 3rem;
+  text-align: center;
+  color: var(--muted);
+}
