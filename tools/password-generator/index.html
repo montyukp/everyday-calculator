@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Generate secure passwords with adjustable length and character sets." />
+    <title>Password Generator | Everyday Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="back-link" href="../../index.html">← Back to home</a>
+        <p class="eyebrow">Secure tool</p>
+        <h1>Password Generator</h1>
+        <p class="intro">Create strong passwords with a cryptographically secure random generator.</p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card" aria-labelledby="password-title">
+        <div class="card-header">
+          <h2 id="password-title">Generate passwords</h2>
+          <p>Choose your length, character types, and how many passwords you want.</p>
+        </div>
+
+        <form id="password-form" class="password-form">
+          <div class="field-group">
+            <label for="length">Length</label>
+            <input id="length" name="length" type="number" min="8" max="64" value="16" />
+          </div>
+
+          <div class="field-group checkbox-group">
+            <label><input type="checkbox" name="uppercase" checked /> Uppercase</label>
+            <label><input type="checkbox" name="lowercase" checked /> Lowercase</label>
+            <label><input type="checkbox" name="numbers" checked /> Numbers</label>
+            <label><input type="checkbox" name="symbols" checked /> Symbols</label>
+          </div>
+
+          <div class="field-group">
+            <label for="count">Number of passwords</label>
+            <input id="count" name="count" type="number" min="1" max="10" value="3" />
+          </div>
+
+          <button type="button" id="generate-button">Generate passwords</button>
+        </form>
+
+        <div class="results" id="results" aria-live="polite"></div>
+      </section>
+    </main>
+  </body>
+</html>
