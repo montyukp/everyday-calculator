@@ -161,6 +161,8 @@ body {
   border: 1px solid var(--border);
   box-shadow: 0 8px 24px rgba(19,34,61,0.06);
   transition: transform 180ms ease, box-shadow 180ms ease;
+  transform-origin: center;
+  animation: fadeUp 360ms ease both;
 }
 
 .tile-card:hover {
@@ -178,6 +180,30 @@ body {
   color: white;
   background: linear-gradient(135deg, var(--accent), var(--accent-strong));
   font-size: 1.05rem;
+}
+
+.tile-icon svg {
+  width: 34px;
+  height: 34px;
+  display: block;
+  transition: transform 180ms ease, opacity 180ms ease;
+  color: white;
+}
+
+.tile-card:hover .tile-icon svg {
+  transform: translateY(-2px) scale(1.03);
+  opacity: 0.98;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px) scale(0.995); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.tile-card:focus,
+.tile-card:focus-within {
+  outline: 3px solid rgba(15,143,143,0.15);
+  box-shadow: 0 20px 48px rgba(15,143,143,0.06);
 }
 
 .tile-body h3 {
