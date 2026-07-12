@@ -125,6 +125,27 @@ select {
   color: #dbeafe;
 }
 
+.tool-link-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.75rem;
+}
+
+.tool-link-grid .tool-link {
+  display: block;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  background: #f8fafc;
+}
+
+.tool-link-grid .tool-link:hover {
+  background: #eff6ff;
+}
+
 @media (max-width: 720px) {
   .vat-form {
     grid-template-columns: 1fr;
