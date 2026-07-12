@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Estimate monthly mortgage repayments and total interest for a loan." />
+    <title>Mortgage Calculator | Everyday Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="back-link" href="../../index.html">← Back to home</a>
+        <p class="eyebrow">Commercial-intent tool</p>
+        <h1>Mortgage / Loan Repayment Calculator</h1>
+        <p class="intro">Estimate monthly repayments, total interest, and the amount you will repay over the full term.</p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card" aria-labelledby="mortgage-title">
+        <div class="card-header">
+          <h2 id="mortgage-title">Enter your loan details</h2>
+          <p>Choose repayment or interest-only terms to see a quick estimate.</p>
+        </div>
+
+        <form id="mortgage-form" class="mortgage-form">
+          <div class="field-group">
+            <label for="loan-amount">Loan amount</label>
+            <input id="loan-amount" name="loanAmount" type="number" step="any" value="250000" />
+          </div>
+
+          <div class="field-group">
+            <label for="interest-rate">Interest rate (%)</label>
+            <input id="interest-rate" name="interestRate" type="number" step="any" value="4.5" />
+          </div>
+
+          <div class="field-group">
+            <label for="term-years">Term (years)</label>
+            <input id="term-years" name="termYears" type="number" min="1" max="40" value="25" />
+          </div>
+
+          <div class="field-group">
+            <label for="repayment-type">Repayment type</label>
+            <select id="repayment-type" name="repaymentType">
+              <option value="repayment">Repayment</option>
+              <option value="interest-only">Interest-only</option>
+            </select>
+          </div>
+        </form>
+
+        <div class="result-panel" aria-live="polite">
+          <p class="result-label">Estimated repayment</p>
+          <p class="result-value" id="result-value">—</p>
+          <p class="result-summary" id="result-summary">Enter your numbers to see the monthly payment and total cost.</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
