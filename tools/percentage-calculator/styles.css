@@ -1,12 +1,14 @@
 :root {
   color-scheme: light;
-  --bg: #f5f7fb;
+  --bg: #f4f8ff;
   --surface: #ffffff;
-  --text: #14213d;
-  --muted: #5f6b7a;
-  --accent: #2563eb;
-  --accent-strong: #1d4ed8;
-  --border: #dce3ee;
+  --surface-soft: #f7fbff;
+  --text: #13233d;
+  --muted: #5f7691;
+  --accent: #0f8f8f;
+  --accent-strong: #0a6f6f;
+  --accent-soft: #dff7f2;
+  --border: #dce8f4;
 }
 
 * {
@@ -16,7 +18,9 @@
 body {
   margin: 0;
   font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  background: var(--bg);
+  background:
+    radial-gradient(circle at top left, rgba(15, 143, 143, 0.16), transparent 28%),
+    linear-gradient(180deg, #f9fdff 0%, var(--bg) 100%);
   color: var(--text);
   line-height: 1.5;
 }
@@ -27,8 +31,8 @@ body {
 }
 
 .site-header {
-  padding: 3rem 0 2rem;
-  background: linear-gradient(135deg, #eff6ff, #f8fafc);
+  padding: 3rem 0 1.6rem;
+  background: linear-gradient(135deg, rgba(15, 143, 143, 0.15), rgba(255, 255, 255, 0.94));
 }
 
 .back-link {
@@ -40,12 +44,16 @@ body {
 }
 
 .eyebrow {
-  margin: 0 0 0.35rem;
+  display: inline-block;
+  margin: 0 0 0.4rem;
+  padding: 0.38rem 0.7rem;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--accent);
   font-size: 0.8rem;
   font-weight: 700;
+  border-radius: 999px;
 }
 
 h1 {
@@ -64,9 +72,10 @@ h1 {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 24px;
-  padding: 1.5rem;
-  box-shadow: 0 10px 30px rgba(20, 33, 61, 0.06);
-  margin: 1.5rem 0;
+  padding: 1.4rem;
+  box-shadow: 0 16px 40px rgba(19, 35, 61, 0.06);
+  margin: 1.25rem 0;
+  border-top: 4px solid var(--accent);
 }
 
 .card-header h2 {
@@ -80,37 +89,38 @@ h1 {
 
 .mode-switcher {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
   gap: 0.6rem;
+  grid-template-columns: 1fr;
   margin-bottom: 1rem;
 }
 
 .mode-tab {
   border: 1px solid var(--border);
   border-radius: 999px;
-  background: #f8fafc;
+  background: var(--surface-soft);
   color: var(--text);
-  padding: 0.7rem 0.9rem;
+  padding: 0.72rem 0.9rem;
   font-weight: 600;
   cursor: pointer;
 }
 
 .mode-tab.active {
-  background: var(--accent);
+  background: linear-gradient(135deg, var(--accent), #3fc0ab);
   color: #fff;
   border-color: var(--accent);
+  box-shadow: 0 10px 20px rgba(15, 143, 143, 0.2);
 }
 
 .calculator-panel {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1.2fr 0.8fr;
+  grid-template-columns: 1fr;
 }
 
 .field-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
+  grid-template-columns: 1fr;
 }
 
 .field {
@@ -133,10 +143,11 @@ select {
 
 .result-panel {
   padding: 1.25rem;
-  border-radius: 18px;
-  background: #111827;
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--accent), #1fb8b7);
   color: white;
   min-height: 220px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
 }
 
 .result-label {
@@ -144,7 +155,7 @@ select {
   text-transform: uppercase;
   letter-spacing: 0.08em;
   font-size: 0.8rem;
-  color: #cbd5e1;
+  color: rgba(255, 255, 255, 0.8);
 }
 
 .result-value {
@@ -155,11 +166,11 @@ select {
 
 .result-summary {
   margin-top: 0.75rem;
-  color: #dbeafe;
+  color: rgba(255, 255, 255, 0.92);
 }
 
 .result-summary.error {
-  color: #fecaca;
+  color: #ffe3e3;
 }
 
 .direction-group {
@@ -183,31 +194,40 @@ select {
 
 .tool-link-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   gap: 0.75rem;
+  grid-template-columns: 1fr;
 }
 
 .tool-link-grid .tool-link {
   display: block;
-  padding: 0.9rem 1rem;
+  padding: 0.95rem 1rem;
   border: 1px solid var(--border);
-  border-radius: 14px;
+  border-radius: 16px;
   color: var(--text);
   text-decoration: none;
   font-weight: 600;
-  background: #f8fafc;
+  background: var(--surface-soft);
 }
 
 .tool-link-grid .tool-link:hover {
-  background: #eff6ff;
+  background: #edf8f7;
+  border-color: var(--accent);
 }
 
-@media (max-width: 720px) {
+@media (min-width: 700px) {
+  .mode-switcher {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .calculator-panel {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1.2fr 0.8fr;
   }
 
   .field-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tool-link-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
